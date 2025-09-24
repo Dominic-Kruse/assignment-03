@@ -1,0 +1,27 @@
+
+<div class="container-md p-5 mt-5 rounded justify-content w-50">
+    <form id="signupForm" class="p-4 shadow rounded bg-white g">
+    <h2 class="text-center mb-5">Sign Up</h2>
+
+    <div class="mb-4">
+      <input type="text" placeholder="username" class="form-control p-2" id="signupUsername" required>
+    </div>
+
+    <div class="mb-4 ">
+      <input type="email" class="form-control p-2" placeholder="email" id="signupEmail" required>
+    </div>
+
+    <div class="mb-4">
+      <input type="password" minlength="8" maxlength="20"  class="form-control p-2" placeholder="password" id="signupPassword" required>
+    </div>
+
+    <div class="mb-4">
+      
+      <input type="password" class="form-control p-2" placeholder="confirm password" id="re-password" required>
+    </div>
+   <div id="passwordError" class="text-danger small mt-1 d-none">
+      Passwords do not match
+    </div>
+    <button type="submit" class="btn btn-primary w-100" id="signupBtn">Sign Up</button>
+  </form>
+</div>
